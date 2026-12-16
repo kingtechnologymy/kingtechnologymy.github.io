@@ -324,7 +324,7 @@ class Component extends DCLogic {
       try {
         const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const el = document.scrollingElement || document.documentElement;
-        const real = !reduce && window.innerHeight < 1400 && el.scrollHeight > window.innerHeight * 1.6;
+        const real = !reduce && !!(window.CSS && CSS.supports('animation-timeline: view()')) && window.innerHeight < 1400 && el.scrollHeight > window.innerHeight * 1.6;
         if (real !== this.state.cine) this.setState({ cine: real });
       } catch (e) {}
     };

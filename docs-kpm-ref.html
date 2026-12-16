@@ -159,7 +159,7 @@ class Component extends DCLogic {
       try {
         const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const el = document.scrollingElement || document.documentElement;
-        const real = !reduce && window.innerHeight < 1400 && el.scrollHeight > window.innerHeight * 1.3;
+        const real = !reduce && !!(window.CSS && CSS.supports('animation-timeline: view()')) && window.innerHeight < 1400 && el.scrollHeight > window.innerHeight * 1.3;
         document.documentElement.classList.toggle('cine', real);
       } catch (e) {}
     };
