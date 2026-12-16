@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Technology · Docs · Install and update software</title>
+<meta name="description" content="Guides for King OS, KPM, King IDE, ROS 2 and AI on the NPU.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="King Technology">
+<meta property="og:title" content="King Technology · Docs · Install and update software">
+<meta property="og:description" content="Guides for King OS, KPM, King IDE, ROS 2 and AI on the NPU.">
+<meta property="og:url" content="https://kingtechnologymy.github.io/docs-help.html">
+<meta property="og:image" content="https://kingtechnologymy.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/6df97eafe604317f98ef9d6a9a15da72.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#070708}
+a{color:#CBA752;text-decoration:none}a:hover{color:#F1D98F}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 18px rgba(203,167,82,.25))}50%{filter:drop-shadow(0 0 42px rgba(203,167,82,.55))}}
+.in{animation:rise 1.1s cubic-bezier(.2,.7,.1,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}
+.crown{animation:rise 1.2s cubic-bezier(.2,.7,.1,1) both,glow 6s ease-in-out 1.2s infinite}
+@supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+.card{transition:transform .6s cubic-bezier(.2,.7,.1,1),border-color .6s,box-shadow .6s}.card:hover{transform:translateY(-6px);border-color:rgba(203,167,82,.6)!important;box-shadow:0 30px 80px -30px rgba(203,167,82,.35)}
+.btn{transition:transform .4s cubic-bezier(.2,.7,.1,1),box-shadow .4s,background .4s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -12px rgba(203,167,82,.6)}
+.nav a{color:#CFC8B8;transition:color .3s}.nav a:hover{color:#F1D98F}
+.photo{transition:transform 1.4s cubic-bezier(.2,.7,.1,1)}.photo:hover{transform:scale(1.04)}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:0}
+.aura{position:absolute;width:70vw;height:70vw;border-radius:50%;filter:blur(90px);opacity:.5;animation:wander 26s ease-in-out infinite alternate}
+@keyframes wander{from{transform:translate3d(-12vw,-8vh,0) scale(1)}to{transform:translate3d(18vw,30vh,0) scale(1.25)}}
+.mesh{position:absolute;inset:-20% 0;background-image:linear-gradient(rgba(203,167,82,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(203,167,82,.055) 1px,transparent 1px);background-size:88px 88px;-webkit-mask-image:radial-gradient(ellipse 60% 55% at 50% 45%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 55% at 50% 45%,#000,transparent 75%)}
+.dot{position:absolute;bottom:-20px;width:3px;height:3px;border-radius:50%;background:#E3C77A;box-shadow:0 0 12px 2px rgba(227,199,122,.7);animation:float linear infinite}
+@keyframes float{0%{transform:translateY(0);opacity:0}10%{opacity:.9}90%{opacity:.6}100%{transform:translateY(-110vh);opacity:0}}
+.bar{position:fixed;top:0;left:0;right:0;height:2px;z-index:20;background:linear-gradient(90deg,#8C6B29,#F3DC9C,#CBA752);transform-origin:left;transform:scaleX(0)}
+.line{height:1px;max-width:1280px;margin:0 auto;background:linear-gradient(90deg,transparent,rgba(203,167,82,.7),transparent);transform:scaleX(.15);opacity:.4}
+@supports (animation-timeline: scroll()){.bar{animation:grow linear both;animation-timeline:scroll(root)}.mesh{animation:pan linear both;animation-timeline:scroll(root)}.line{animation:draw linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}
+@keyframes grow{to{transform:scaleX(1)}}@keyframes pan{to{transform:translateY(-18%) rotate(.0001deg)}}@keyframes draw{to{transform:scaleX(1);opacity:1}}
+@media (max-height:720px){.cue{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/*CINE*/
+.mask{display:block;overflow:hidden;padding-bottom:.08em}
+.mask>span{display:block;animation:lift 1.2s cubic-bezier(.16,.8,.1,1) both}
+.mask.m2>span{animation-delay:.18s}.mask.m3>span{animation-delay:.36s}
+@keyframes lift{from{transform:translateY(110%)}to{transform:none}}
+.chero{position:relative;min-height:min(100vh,860px);display:flex;align-items:center;justify-content:center;overflow:hidden;box-sizing:border-box}
+.chero>.sweep{position:absolute;inset:-30% -80%;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(243,220,156,.14) 50%,transparent 58%);transform:translateX(-60%);animation:sweep 3.4s cubic-bezier(.4,0,.2,1) .5s both}
+@keyframes sweep{to{transform:translateX(60%)}}
+.cue{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:#A9A193;animation:rise 1.2s cubic-bezier(.2,.7,.1,1) 1s both}
+.cue i{display:block;width:1px;height:52px;background:linear-gradient(180deg,rgba(203,167,82,0),#CBA752);transform-origin:top;animation:cue 2.4s ease-in-out infinite}
+.cine .chero{padding-bottom:190px!important}
+@keyframes cue{0%{transform:scaleY(0);opacity:0}40%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1) translateY(30px);opacity:0}}
+html.cine:has(.chero) header.hdr{position:fixed!important;left:0;right:0;top:0;background:rgba(7,7,8,0)!important;border-bottom-color:rgba(203,167,82,0)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@supports (animation-timeline: view()){
+ html.cine:has(.chero) header.hdr{animation:hdr linear both;animation-timeline:scroll(root);animation-range:0 320px}
+ html.cine .chero>.hc{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:0 620px}
+ html.cine img.reveal{animation:clip linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+ html.cine h2.ch{animation:bigIn linear both;animation-timeline:view();animation-range:entry 0% cover 32%}
+}
+@keyframes hdr{to{background:rgba(7,7,8,.82);border-bottom-color:rgba(203,167,82,.16);backdrop-filter:blur(18px)}}
+@keyframes heroOut{to{opacity:0;transform:translateY(-80px)}}
+@keyframes clip{from{clip-path:inset(14% 18% round 24px);transform:scale(1.06)}to{clip-path:inset(0 0 round 0);transform:none}}
+@keyframes bigIn{from{opacity:0;letter-spacing:.1em;filter:blur(6px)}to{opacity:1;letter-spacing:0;filter:none}}
+@media (prefers-reduced-motion:reduce){.chero>.sweep,.cue{display:none}}
+</style>
+<style>sc-if,sc-for{display:none}
+@media (max-width:760px){.hdr nav{padding:12px 16px!important;gap:10px 12px!important}.hdr .nav{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;gap:22px!important;scrollbar-width:none;padding-bottom:2px}.hdr .nav::-webkit-scrollbar{display:none}.hdr .nav a{white-space:nowrap}.hdr .btn{padding:9px 14px!important;font-size:11px!important}.hdr img{height:32px!important}}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #EDE7DA; overflow-x: clip">
+<div class="bar" aria-hidden="true"></div>
+<div class="fx" aria-hidden="true">
+<div class="aura" style="left: -10vw; top: -20vh; background: radial-gradient(circle, rgba(203,167,82,.34), rgba(203,167,82,0) 65%)"></div>
+<div class="aura" style="right: -25vw; top: 40vh; animation-duration: 34s; animation-direction: alternate-reverse; background: radial-gradient(circle, rgba(140,107,41,.4), rgba(140,107,41,0) 65%)"></div>
+<div class="mesh"></div>
+<span class="dot" style="left: 8%; animation-duration: 19s"></span><span class="dot" style="left: 21%; animation-duration: 26s; animation-delay: -9s"></span><span class="dot" style="left: 37%; animation-duration: 22s; animation-delay: -4s"></span><span class="dot" style="left: 52%; animation-duration: 30s; animation-delay: -15s"></span><span class="dot" style="left: 66%; animation-duration: 21s; animation-delay: -2s"></span><span class="dot" style="left: 79%; animation-duration: 27s; animation-delay: -12s"></span><span class="dot" style="left: 92%; animation-duration: 24s; animation-delay: -7s"></span>
+</div>
+<div style="position: relative; z-index: 1">
+
+<header class="hdr" style="position: sticky; top: 0; z-index: 10; background: rgba(7,7,8,.72); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid rgba(203,167,82,.14)">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="index.html" aria-label="King Technology home"><img src="assets/4cdb315fd8bbe9ba831b1c9a2368d552.svg" alt="King Technology" style="height: 40px; display: block"></a>
+<div class="nav" style="display: flex; flex-wrap: wrap; gap: 30px; font-size: 14px; letter-spacing: .04em">
+<a href="products.html">Products</a><a href="download.html">Download</a><a href="docs.html" aria-current="page" style="color: #F1D98F">Docs</a><a href="community.html">Community</a><a href="progress.html">Progress</a><a href="news.html">News</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</div>
+<a class="btn" href="index.html#waitlist" style="padding: 12px 22px; border: 1px solid rgba(203,167,82,.55); border-radius: 999px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #F1D98F">Join the waitlist</a>
+</nav>
+</header>
+
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px 32px 120px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+
+<nav aria-label="Docs" style="flex: 1 1 220px; max-width: 260px; position: sticky; top: 100px; display: flex; flex-direction: column; gap: 22px; font-size: 14px">
+<a href="docs.html" style="color: #A9A193">← All docs</a>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Get started</p><a href="docs-start.html" style="color: #A9A193">Your first hour</a><a href="docs-start.html#wifi" style="color: #A9A193">Wi-Fi, SSH and remote access</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">King OS</p><a href="docs-king-os.html#modes" style="color: #A9A193">Desktop and headless modes</a><a href="docs-king-os.html#hardware" style="color: #A9A193">The hardware manager</a><a href="docs-ros.html" style="color: #A9A193">ROS 2 on King OS</a><a href="docs-npu.html" style="color: #A9A193">AI on the NPU</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">KPM</p><a href="docs-kpm.html" style="color: #A9A193">Install and update software</a><a href="docs-kpm-ref.html#search" style="color: #A9A193">Search and package details</a><a href="docs-packages.html" style="color: #A9A193">Package list</a><a href="docs-kpm-ref.html#undo" style="color: #A9A193">Undo an update</a><a href="docs-kpm-ref.html#policy" style="color: #A9A193">Control updates with kpm policy</a><a href="docs-kpm-ref.html#doctor" style="color: #A9A193">Fix problems with kpm doctor</a><a href="docs-kpm-ref.html#commands" style="color: #A9A193">Command reference</a><a href="docs-kpm-ref.html#seal" style="color: #A9A193">What the King Seal protects</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">King IDE</p><a href="docs-ide.html#install" style="color: #A9A193">Install on your PC</a><a href="docs-ide.html#connect" style="color: #A9A193">Connect to your board</a><a href="docs-ide.html#tabs" style="color: #A9A193">The Packages and Hardware tabs</a><a href="docs-ide.html#ros" style="color: #A9A193">The ROS 2 panel</a><a href="docs-npu.html#convert" style="color: #A9A193">Convert a model with RKNN</a><a href="docs-ide.html#keys" style="color: #A9A193">Keyboard shortcuts</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Help</p><a href="docs-help.html" style="color: #F1D98F; padding-left: 12px; border-left: 2px solid #CBA752">Troubleshooting</a></div>
+</nav>
+
+<article style="flex: 999 1 560px; min-width: 0; max-width: 760px; font-size: 16px; line-height: 1.85; color: #B3AB9C">
+<p class="in" style="margin: 0 0 14px; font-size: 13px; color: #8F887A">Docs / Help / Troubleshooting</p>
+<h1 style="margin: 0 0 18px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(42px, 5vw, 64px); line-height: 1.02; color: #F6EFDF"><span class="mask m1"><span>Troubleshooting</span></span></h1>
+<p class="in d2" style="margin: 0 0 10px; font-size: 18px; color: #CFC8B8">Find your problem below and follow the fix. If it isn't here, run kpm doctor first, then ask on the forum.</p>
+<p class="in d2" style="margin: 0 0 24px; display: flex; flex-wrap: wrap; gap: 10px"><span style="padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(159,211,161,.4); font-size: 12px; color: #9FD3A1">Tested on ROCK 4D ✓</span><span style="padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(203,167,82,.35); font-size: 12px; color: #F1D98F">King OS: Kalinga · KPM 2.0.1</span><span style="padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); font-size: 12px; color: #A9A193">Troubleshooting · 6 min read</span></p>
+<h2 id="first" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">Start here</h2><pre style="margin: 0 0 24px; padding: 18px 22px; border-radius: 14px; background: #0B0B0C; border: 1px solid rgba(203,167,82,.2); font: 14px/1.7 ui-monospace, Menlo, monospace; color: #F1D98F; overflow-x: auto">kpm doctor</pre><p style="margin: 0 0 16px">It finds most problems with software and shows the command that fixes each one.</p><h2 id="seal" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">KPM says the King Seal check failed</h2><p style="margin: 0 0 16px">KPM refused a package list or a package because it didn't match the seal. Nothing was installed and your board is unchanged.</p><ol style="margin: 0 0 24px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Check the board's date and time with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">date</code>. A wrong clock makes secure checks fail. King OS fixes the clock by itself once the board is online, so wait a minute and try again.</li><li>Run <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">sudo kpm update</code> again. A download that broke on the way will be fetched fresh.</li><li>If it still fails, don't try to work around it. Post the message on the forum.</li></ol><h2 id="download" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">KPM can't download anything</h2><ul style="margin: 0 0 24px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Check the board is online: <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">ping -c 3 github.com</code></li><li>Check the date and time with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">date</code>. If it is far off, wait a minute for King OS to fix it, then try again.</li><li>Run <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">sudo kpm update</code>, then try the install again.</li></ul><h2 id="ssh" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">SSH can't reach the board</h2><ul style="margin: 0 0 24px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Check the board's address with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">hostname -I</code>. It can change after a restart.</li><li>Make sure the PC and the board are on the same network.</li><li>On a phone hotspot, switch the hotspot to <span style="color: #EDE7DA">2.4 GHz</span>. Many hotspots on 5 GHz stop devices from seeing each other.</li><li>On campus or office Wi-Fi that blocks devices from each other, use a VPN such as Tailscale. See <a href="docs-start.html#remote">Work from anywhere</a>.</li></ul><h2 id="missing" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">A program won't start: a file is missing</h2><p style="margin: 0 0 16px">Run <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">kpm doctor</code>. It finds which package the missing file belongs to and shows the command to put it back.</p><h2 id="update" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">Something broke after an update</h2><p style="margin: 0 0 16px">See what changed recently, then put the package that broke back to its previous version:</p><pre style="margin: 0 0 24px; padding: 18px 22px; border-radius: 14px; background: #0B0B0C; border: 1px solid rgba(203,167,82,.2); font: 14px/1.7 ui-monospace, Menlo, monospace; color: #F1D98F; overflow-x: auto">kpm history
+sudo kpm rollback &lt;package&gt;</pre><p style="margin: 0 0 16px">Then tell us what broke with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">kpm report "what went wrong"</code> or on the forum, so we can fix the package.</p><h2 id="rviz" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">RViz won't start</h2><p style="margin: 0 0 16px">Sign out, choose the <span style="color: #EDE7DA">X11 session</span> on the sign-in screen, sign in and try again. In the next King OS release, RViz also runs on the default session.</p><h2 id="firefox" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">Firefox feels slow</h2><p style="margin: 0 0 16px">In King OS: Kalinga, Firefox draws pages with the processor instead of the graphics chip, to stay stable. It works, but heavy pages are slower. We are working on it for a later release.</p><h2 id="slow" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">The board is slow or runs out of memory</h2><ul style="margin: 0 0 24px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px"><li>Close the apps you don't need, or switch to <a href="docs-king-os.html#modes">headless mode</a> to free memory.</li><li>Watch what is using the board with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">htop</code> (install it with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">sudo kpm install htop</code>).</li><li>Check that zram is on with <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">kpm zram status</code>, and the profile and NPU load in the <a href="docs-ide.html#tabs">Hardware tab</a>.</li><li>Make sure the board has a good power supply and some airflow. A hot board slows itself down to stay safe.</li></ul><h2 id="ask" style="margin: 56px 0 12px; font-size: 28px; font-weight: 500; color: #F6EFDF; scroll-margin-top: 110px">Still stuck?</h2><p style="margin: 0 0 16px">Ask on the <a href="community.html">King Forum</a>. Include your King OS version, what you did, what you expected, and the full output of <code style="padding: 1px 6px; border-radius: 6px; background: rgba(203,167,82,.1); color: #F1D98F; font: 14px ui-monospace, Menlo, monospace">kpm doctor</code>.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 56px; padding: 28px 0; border-top: 1px solid rgba(203,167,82,.25); border-bottom: 1px solid rgba(203,167,82,.25)">
+<a href="docs-ide.html" style="display: flex; flex-direction: column; gap: 4px; font-size: 15px"><span style="font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #8F887A">Previous</span>King IDE guide</a>
+<a href="docs.html" style="display: flex; flex-direction: column; gap: 4px; text-align: right; font-size: 15px"><span style="font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #8F887A">Next</span>All docs</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 28px; font-size: 15px">
+<sc-if value="{{ voted }}" hint-placeholder-val="{{ false }}"><span style="color: #9FD3A1">{{ thanks }}</span></sc-if>
+<sc-if value="{{ notVoted }}" hint-placeholder-val="{{ true }}"><span style="color: #CFC8B8">Was this page helpful?</span>
+<button type="button" onClick="{{ yes }}" aria-label="Yes, helpful" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(203,167,82,.4); background: transparent; color: #F1D98F; font: 14px Inter, sans-serif; cursor: pointer">Yes</button>
+<button type="button" onClick="{{ no }}" aria-label="No, not helpful" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(255,255,255,.15); background: transparent; color: #CFC8B8; font: 14px Inter, sans-serif; cursor: pointer">No</button></sc-if>
+<a href="community.html" style="margin-left: auto; font-size: 14px">Ask on the forum →</a>
+</div>
+</article>
+
+<aside aria-label="On this page" style="flex: 1 1 180px; max-width: 210px; position: sticky; top: 100px; display: flex; flex-direction: column; gap: 10px; font-size: 13px">
+<p style="margin: 0 0 4px; font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">On this page</p>
+<a href="#first" style="color: #A9A193">Start here</a><a href="#seal" style="color: #A9A193">KPM says the King Seal check failed</a><a href="#download" style="color: #A9A193">KPM can't download anything</a><a href="#ssh" style="color: #A9A193">SSH can't reach the board</a><a href="#missing" style="color: #A9A193">A program won't start: a file is missing</a><a href="#update" style="color: #A9A193">Something broke after an update</a><a href="#rviz" style="color: #A9A193">RViz won't start</a><a href="#firefox" style="color: #A9A193">Firefox feels slow</a><a href="#slow" style="color: #A9A193">The board is slow or runs out of memory</a><a href="#ask" style="color: #A9A193">Still stuck?</a>
+</aside>
+</div>
+
+<footer style="border-top: 1px solid rgba(203,167,82,.16); background: #050506">
+<div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 40px; font-size: 14px; line-height: 2.1">
+<div><img src="assets/89503f5bede926bfafcb4ae3bb3d93c9.svg" alt="King Technology" style="width: 150px; display: block"></div>
+<div><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Products</p><a href="products.html#king-os" style="display: block; color: #A9A193">King OS</a><a href="products.html#king-ide" style="display: block; color: #A9A193">King IDE</a><a href="products.html#kpm" style="display: block; color: #A9A193">KPM</a><a href="products.html#hardware" style="display: block; color: #A9A193">King SBC Series</a></div>
+<div ><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Developers</p><a href="download.html" style="display: block; color: #A9A193">Download</a><a href="docs.html" style="display: block; color: #A9A193">Docs</a><a href="community.html" style="display: block; color: #A9A193">Community</a><a href="progress.html" style="display: block; color: #A9A193">Progress</a></div>
+<div ><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Company</p><a href="about.html" style="display: block; color: #A9A193">About</a><a href="news.html" style="display: block; color: #A9A193">News and press kit</a><a href="contact.html" style="display: block; color: #A9A193">Contact</a></div>
+<div id="follow"><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Follow</p><a href="https://www.instagram.com/kingtechnology.my" target="_blank" rel="noopener" style="display: block; color: #A9A193">Instagram</a><a href="https://www.youtube.com/@kingtechnologymalaysia" target="_blank" rel="noopener" style="display: block; color: #A9A193">YouTube</a><a href="https://www.facebook.com/share/19oeGgEP5D/" target="_blank" rel="noopener" style="display: block; color: #A9A193">Facebook</a></div>
+<div ><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: .25em; text-transform: uppercase; color: #CBA752">Legal</p><a href="legal.html#privacy" style="display: block; color: #A9A193">Privacy</a><a href="legal.html#terms" style="display: block; color: #A9A193">Terms</a><a href="legal.html#licences" style="display: block; color: #A9A193">Open-source licences</a></div>
+</div>
+<div id="social-icons" style="display: flex; justify-content: center; gap: 22px; padding: 8px 0 28px"><a href="https://www.instagram.com/kingtechnology.my" target="_blank" rel="noopener" aria-label="King Technology on Instagram" style="display: block"><img src="assets/7360f887c73722e3740ed31ab9839ebd.png" alt="Instagram" style="width: 32px; height: 32px; display: block; object-fit: contain"></a><a href="https://www.youtube.com/@kingtechnologymalaysia" target="_blank" rel="noopener" aria-label="King Technology on YouTube" style="display: block"><img src="assets/4f43d9fb9aa1ef037743c9b1696bade9.png" alt="YouTube" style="width: 32px; height: 32px; display: block; object-fit: contain"></a><a href="https://www.facebook.com/share/19oeGgEP5D/" target="_blank" rel="noopener" aria-label="King Technology on Facebook" style="display: block"><img src="assets/f14ca30366c1bbf5ea7bf4000bfcef3f.png" alt="Facebook" style="width: 32px; height: 32px; display: block; object-fit: contain"></a></div>
+<p style="margin: 0 auto; max-width: 1280px; padding: 24px 32px 48px; font-size: 12px; color: #7D776B; border-top: 1px solid rgba(255,255,255,.04)">© 2026 King Technology · Malaysia</p>
+</footer>
+</div>
+</div>
+<script src="kt-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  cineInit() {
+    const check = () => {
+      try {
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const el = document.scrollingElement || document.documentElement;
+        const real = !reduce && window.innerHeight < 1400 && el.scrollHeight > window.innerHeight * 1.3;
+        document.documentElement.classList.toggle('cine', real);
+      } catch (e) {}
+    };
+    check();
+    try { window.addEventListener('resize', check); window.addEventListener('scroll', check, { passive: true }); } catch (e) {}
+  }
+  componentDidMount() { this.cineInit(); }
+
+  state = { vote: '' };
+  renderVals() {
+    const v = this.state.vote;
+    return { voted: v !== '', notVoted: v === '',
+      thanks: v === 'yes' ? 'Thanks! Glad it helped.' : 'Thanks for telling us. Ask on the forum or email us and we will improve this page.',
+      yes: () => this.setState({ vote: 'yes' }), no: () => this.setState({ vote: 'no' }) };
+  }
+}
+KT.mount(Component);
+</script>
+</body>
+</html>
