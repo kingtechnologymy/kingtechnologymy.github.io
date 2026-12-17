@@ -5,5 +5,5 @@
 window.KT_CONFIG = {
   url: 'https://csrsylwcvnuyodiwlkul.supabase.co',
   anonKey: 'sb_publishable_cOxeVNFHJ0XIz-Nxm8F2XQ_0KT_Mi3P',
-  providers: []   // add 'github' and 'google' after they are switched on in Supabase; email link works now
+  providers: ['github']   // add 'github' and 'google' after they are switched on in Supabase; email link works now
 };
