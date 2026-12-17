@@ -1,9 +1,9 @@
 /* King Technology community settings.
-   Paste the two values from Supabase -> Project Settings -> API.
-   The anon key is meant to be public; the database rules protect the data.
-   NEVER put the service_role key here. */
+   Public values from Supabase -> API Keys (publishable key) and the project URL.
+   The publishable key is meant to be public; the database rules protect the data.
+   NEVER put the secret (sb_secret_...) key or the database password here. */
 window.KT_CONFIG = {
-  url: '',          // e.g. 'https://abcdxyz.supabase.co'
-  anonKey: '',      // the long 'eyJ...' anon public key
-  providers: ['github', 'google']   // sign-in buttons to show; email link always works
+  url: 'https://csrsylwcvnuyodiwlkul.supabase.co',
+  anonKey: 'sb_publishable_cOxeVNFHJ0XIz-Nxm8F2XQ_0KT_Mi3P',
+  providers: []   // add 'github' and 'google' after they are switched on in Supabase; email link works now
 };
